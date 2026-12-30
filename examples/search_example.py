@@ -30,4 +30,6 @@ if db_search.search_count():
     # - do some action with open element, part in this example -
     print(editor.active_object(Part).main_body().name())
 
+app.services().propagate_service().plm_propagate()
+
 input("Press enter to continue...")
